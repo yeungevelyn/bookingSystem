@@ -1,0 +1,64 @@
+<html>
+    <head>
+        <title>Register</title>
+        <style>
+               body {
+                text-align: center;
+                margin-top: 100px;
+                font-family: Arial, sans-serif;
+            }
+
+             label {
+                display: inline-block;
+                width: 150px;
+                text-align: left;
+            }
+
+            input[type="text"], input[type="password"], select {
+                width: 200px;
+            }
+
+            input[type="submit"]{
+                margin: 20px;
+                background-color: #4CAF50;
+                color: white;  
+                border: none;
+                width: 100px;
+                padding: 10px;
+            }   
+            input[type="reset"] {
+                margin: 20px;
+                background-color: #f44336;
+                color: white;
+                border: none;
+                width: 100px;
+                padding: 10px ;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Register</h1>
+        <form method="post" action="/assignment/public/register">
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName"><br><br>
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName"><br><br>
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email" ><br><br>
+            <label for="phone">Phone:</label>
+            <input type="text" id="phone" name="phone"><br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" ><br><br>
+            <label for="confirm_password">Confirm Password:</label>
+            <input type="password" id="confirm_password" name="confirm_password"><br><br>
+            <label for="type">User Type:</label>
+            <select id="type" name="type" required>
+                <option value="1">User</option>
+                <option value="0">Admin</option>
+            </select><br><br>
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+        </form>
+        <div> Already have an account? <a href="/assignment/public/login">Login</a></div>
+    </body>
+</html>

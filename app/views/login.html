@@ -1,0 +1,73 @@
+<html>
+<head>
+    <title>Login</title>
+
+<style>
+    body {
+        text-align: center;
+        margin-top: 100px;
+        font-family: Arial, sans-serif;
+    }
+
+    label {
+        display: inline-block;
+        width: 100px;
+        text-align: left;
+    }
+
+    input[type="text"], input[type="password"] {
+        width: 200px;
+    }
+
+    input[type="submit"]{
+        margin: 20px;
+        background-color: #4CAF50;
+        color: white;  
+        border: none;
+        width: 100px;
+        padding: 10px;
+    }   
+
+    input[type="reset"] {
+        margin: 20px;
+        background-color: #f44336;
+        color: white;
+        border: none;
+        width: 100px;
+        padding: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <h1>Login</h1>
+
+    <form method="post" action="/assignment/public/login">
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email">
+
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+
+        <br><br>
+
+        <input type="submit" value="Login">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <div>
+        Don't have an account?
+        <a href="/assignment/public/register">Register</a>
+    </div>
+
+</div>
+
+</body>
+</html>
